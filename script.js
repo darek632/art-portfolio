@@ -1,36 +1,40 @@
 // ---------------------------------------------------------
-// Add your works here. Put the image files in /images.
+// carousel array
 // ---------------------------------------------------------
 const works = [
-  {
-    src: "images/arms-crossed.webp",
-    title: "Last-minute outfit change",
-    details: "Monotype in oil on Awagami Kitakata Select",
-    measurements: "52 x 44 cm",
-    year: "2026"
-  },
-  {
-    src: "images/blue-hill.webp",
-    title: "Blue hill",
-    details: "Oil on gesso Board",
-    measurements: "28 x 35.5 cm",
-    year: "2026"
-  },
-  {
+
+    {
     src: "images/dog-bandana.webp",
     title: "Jacquard Path",
     details: "Oil on gesso Board",
     measurements: "28 x 35.5 cm",
     year: "2026"
   },
+
   {
-    src: "images/green-background.webp",
-    title: "Green Fence",
+    src: "images/lady-dress.webp",
+    title: "Behind the Shutters",
     details: "Oil on gesso Board",
     measurements: "28 x 35.5 cm",
     year: "2026"
   },
+
+   {
+    src: "images/blue-hill.webp",
+    title: "Blue Territory",
+    details: "Oil on gesso Board",
+    measurements: "28 x 35.5 cm",
+    year: "2026"
+  },
+
   {
+    src: "images/green-background.webp",
+    title: "The Walled Garden",
+    details: "Oil on gesso Board",
+    measurements: "28 x 35.5 cm",
+    year: "2026"
+  },
+   {
     src: "images/yellow-red-lady.webp",
     title: "Trans-Siberian railway crossing",
     details: "Monotype in oil on Awagami Kitakata Select",
@@ -38,6 +42,16 @@ const works = [
     year: "2026"
     // sample layout 
   },
+
+  {
+    src: "images/arms-crossed.webp",
+    title: "Last-minute outfit change",
+    details: "Monotype in oil on Awagami Kitakata Select",
+    measurements: "52 x 44 cm",
+    year: "2026"
+  },
+ 
+ 
   {
     src: "images/lamp-room.webp",
     title: "Morning in the foresteria",
@@ -45,13 +59,7 @@ const works = [
     measurements: "52 x 44 cm",
     year: "2026"
   },
-  {
-    src: "images/lady-dress.webp",
-    title: "Lady Dress",
-    details: "Oil on gesso Board",
-    measurements: "28 x 35.5 cm",
-    year: "2026"
-  }
+  
   
 ];
 
